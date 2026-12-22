@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Paparazzi Score Ranking</title>
+
+</head>
+
+<body>
+
+    <h1>Pro Paparazzi Score Ranking</h1>
+    <label for="limit-input">表示件数（１～３０）</label>
+
+    <input id="limit-input" type="number" value="10" min="1" max="30" style="width: 300px;"><br>
+    <button id="getScore">Get Score</button><br>
+
+    <table id="ranking-table" border="1" style="margin-top: 16px; border-collapse: collapse; width: 420px;">
+        <thead>
+            <tr>
+            <tr>順位</tr>
+            <tr>名前</tr>
+            <tr>スコア</tr>
+            </tr>
+        </thead>
+        <tbody id="ranking-body"></tbody>
+    </table>
+
+    <script src="scoreGet.js"></script>
+
+
+
+</body>
+
+</html>
